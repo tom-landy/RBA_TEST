@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: tlv-accounting-lab
+    runtime: static
+    buildCommand: echo "index.html is prebuilt; nothing to build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache
