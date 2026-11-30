@@ -18,7 +18,7 @@ Source is in `src/`. Edit there, then run `python3 build.py` to regenerate `inde
 `render.yaml` defines a static site with no build step that publishes the repo root (`index.html`). In Render: New → Blueprint → pick this repo. Or New → Static Site with build command blank (or `echo ok`) and publish directory `.`. After editing `src/`, run `python3 build.py` and commit the new `index.html` before pushing.
 
 ## Core resource bank (content areas 1 to 13)
-`core/index.html` is a second standalone page: a resource bank for the core component (Core Paper 1 areas 1, 2, 6, 8 to 12; Core Paper 2 areas 3, 4, 5, 7, 13; and the Employer Set Project). It is served at `/core/` on Render with no extra configuration. A tab strip at the top of both pages switches between **1st year** (the core bank) and **2nd year** (this Lab).
+`core/index.html` is a second standalone page: a resource bank for the core component (Core Paper 1 areas 1, 2, 6, 8 to 12; Core Paper 2 areas 3, 4, 5, 7, 13; and the Employer Set Project). It is served at `/core/` on Render with no extra configuration. A tab strip at the top of both pages switches between **Year 1** (the core bank) and **Year 2** (this Lab).
 
 - **Content areas**: each area has Learn (notes by spec sub-topic, with red/amber/green ratings), Recall (flashcards, quiz, key-term matching), Understand (true/false misconceptions, Explain questions), Apply (short scenarios), Analyse & evaluate (6, 9 and 12 mark questions with planning frames and self-marking checklists) and Teach (starters, discussion, activities, misconceptions, exit tickets, projected quick-fire, printable worksheets).
 - **Exam skills**: paper structure, AO weightings, command words, chains of reasoning, judgements, levels guidance.
