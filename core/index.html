@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TLV Core Resource Bank</title>
 <meta name="description" content="Resource bank for the Pearson T Level Technical Qualification in Accounting core: content areas 1 to 13, Core Papers 1 and 2 and the Employer Set Project.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e4f'/%3E%3Ctext x='16' y='21' font-size='12' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ECORE%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%230b6e4f' width='40' height='40' rx='9'/%3E%3Cg fill='%23fff'%3E%3Crect x='7' y='9' width='26' height='3.2' rx='1.6'/%3E%3Crect x='18.4' y='9' width='3.2' height='23' rx='1.6'/%3E%3Cg opacity='.85'%3E%3Crect x='8' y='16' width='8' height='2' rx='1'/%3E%3Crect x='8' y='21' width='8' height='2' rx='1'/%3E%3Crect x='8' y='26' width='5.5' height='2' rx='1'/%3E%3Crect x='24' y='16' width='8' height='2' rx='1'/%3E%3Crect x='24' y='21' width='8' height='2' rx='1'/%3E%3Crect x='26.5' y='26' width='5.5' height='2' rx='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
   --bg:#f5f6f8; --panel:#ffffff; --ink:#1b2430; --muted:#5d6878; --line:#d9dee6;
@@ -46,7 +46,13 @@ input,select,textarea{font:inherit;color:inherit}
 .top{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:56px;flex-wrap:wrap}
 .brand{font-weight:700;display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:inherit}
-.brand .logo{width:28px;height:28px;border-radius:7px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:12px;font-weight:800}
+.sitelogo{display:block;line-height:0;border-radius:9px}
+.sitelogo svg{display:block}
+.sitelogo .lg-bg{fill:var(--accent)}
+.sitelogo .lg-fg{fill:var(--accent-ink)}
+.sitelogo .lg-ln{opacity:.85}
+.sitelogo:hover{filter:brightness(1.08)}
+.sitelogo:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
 nav.main{display:flex;gap:2px;flex-wrap:wrap;flex:1}
 nav.main a{padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:500;font-size:14px}
 nav.main a:hover{background:var(--chip);color:var(--ink)}
@@ -191,11 +197,12 @@ select.sel{border:1px solid var(--line);border-radius:8px;padding:6px 8px;backgr
 <body>
 <div class="yearbar"><div class="wrap"><a href="#" class="on">Year 1</a><a href="../index.html" class="">Year 2</a></div></div>
 <header class="top"><div class="wrap">
-  <a class="brand" href="#"><span class="logo">1–13</span>TLV Core Resource Bank</a>
+  <a class="brand" href="#">TLV Core Resource Bank</a>
   <nav class="main" id="nav">
     <a href="#" data-r="">Home</a><a href="#areas" data-r="areas">Content areas</a><a href="#exam" data-r="exam">Exam skills</a><a href="#calc" data-r="calc">Calculations</a><a href="#mixed" data-r="mixed">Mixed quiz</a><a href="#esp" data-r="esp">ESP</a><a href="#teacher" data-r="teacher">Teacher</a><a href="#progress" data-r="progress">My progress</a>
   </nav>
   <button class="iconbtn" id="theme" title="Light or dark mode" aria-label="Toggle light or dark mode">◐</button>
+  <a class="sitelogo" href="#" title="TLV Core Resource Bank home" aria-label="TLV Core Resource Bank home"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect class="lg-bg" width="40" height="40" rx="9"/><g class="lg-fg"><rect x="7" y="9" width="26" height="3.2" rx="1.6"/><rect x="18.4" y="9" width="3.2" height="23" rx="1.6"/><g class="lg-ln"><rect x="8" y="16" width="8" height="2" rx="1"/><rect x="8" y="21" width="8" height="2" rx="1"/><rect x="8" y="26" width="5.5" height="2" rx="1"/><rect x="24" y="16" width="8" height="2" rx="1"/><rect x="24" y="21" width="8" height="2" rx="1"/><rect x="26.5" y="26" width="5.5" height="2" rx="1"/></g></g></svg></a>
 </div></header>
 <main><div class="wrap" id="view"></div></main>
 <script>
