@@ -270,9 +270,20 @@ select,textarea{padding:6px 8px;border:1px solid var(--line);border-radius:6px;b
 .askbg{position:fixed;inset:0;background:rgba(15,20,28,.45);display:grid;place-items:center;z-index:100;padding:16px}
 .askbox{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:18px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.3)}
 
+/* year tabs (shared by the Lab and the core bank) */
+.yearbar{background:var(--ink);color:var(--bg)}
+.yearbar .wrap{display:flex;gap:4px;align-items:flex-end;padding-top:6px;flex-wrap:wrap}
+.yearbar a{padding:7px 16px 8px;border-radius:9px 9px 0 0;text-decoration:none;color:var(--bg);opacity:.75;font-weight:600;font-size:14px;white-space:nowrap}
+.yearbar a:hover{opacity:1}
+.yearbar a.on{background:var(--panel);color:var(--ink);opacity:1}
+.yearbar small{font-weight:400;opacity:.8;margin-left:6px}
+@media (max-width:560px){.yearbar small{display:none}.yearbar a{padding:6px 12px 7px}}
+@media print{.yearbar{display:none!important}}
+
 </style>
 </head>
 <body>
+<div class="yearbar"><div class="wrap"><a href="core/index.html" class="">Year 1</a><a href="#" class="on">Year 2</a></div></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="#home" style="text-decoration:none;color:inherit">TLV Accounting Lab</a>
   <nav class="main">
@@ -2563,7 +2574,6 @@ function pageHome() {
       <div class="card">
         <h1>TLV Accounting practice lab</h1>
         <p>Everything for exam practice in one page: a bank of business data, spreadsheet tasks that check your answers, a Sage-style accounts package, quick-fire ledger drills and revision notes. Nothing to install and no other apps needed. Your progress is saved in this browser.</p>
-        <div class="callout"><b>Core Paper 2</b> (Pearson, written, 2.5 hours, 90 marks; Section A 40%, Section B 60%) covers content areas <b>3</b> Regulation, <b>4</b> Professionalism and ethics, <b>5</b> Security and risk, <b>7</b> Law and <b>13</b> Fundamentals of financial accounting 2. The Assistant Accountant occupational specialism (PO1 to PO5) is practised in the spreadsheet and Sage sections.</div>
         <div class="grid g2" style="margin-top:14px">
           <a class="list-item" href="#data"><b>📚 Data bank</b><br><span class="small muted">Trial balances, SPL, SFP, ETB and appropriation accounts for three businesses, plus two-year company data.</span></a>
           <a class="list-item" href="#sheets"><b>🧮 Spreadsheet tasks</b><br><span class="small muted">${TASKS.length} tasks with formulas, AutoSum, fill down and instant checking.</span></a>

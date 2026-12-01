@@ -260,3 +260,13 @@ a.list-item{text-decoration:none}
 select,textarea{padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);max-width:100%}
 .askbg{position:fixed;inset:0;background:rgba(15,20,28,.45);display:grid;place-items:center;z-index:100;padding:16px}
 .askbox{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:18px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+
+/* year tabs (shared by the Lab and the core bank) */
+.yearbar{background:var(--ink);color:var(--bg)}
+.yearbar .wrap{display:flex;gap:4px;align-items:flex-end;padding-top:6px;flex-wrap:wrap}
+.yearbar a{padding:7px 16px 8px;border-radius:9px 9px 0 0;text-decoration:none;color:var(--bg);opacity:.75;font-weight:600;font-size:14px;white-space:nowrap}
+.yearbar a:hover{opacity:1}
+.yearbar a.on{background:var(--panel);color:var(--ink);opacity:1}
+.yearbar small{font-weight:400;opacity:.8;margin-left:6px}
+@media (max-width:560px){.yearbar small{display:none}.yearbar a{padding:6px 12px 7px}}
+@media print{.yearbar{display:none!important}}

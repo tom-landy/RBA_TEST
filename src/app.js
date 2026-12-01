@@ -69,7 +69,6 @@ function pageHome() {
       <div class="card">
         <h1>TLV Accounting practice lab</h1>
         <p>Everything for exam practice in one page: a bank of business data, spreadsheet tasks that check your answers, a Sage-style accounts package, quick-fire ledger drills and revision notes. Nothing to install and no other apps needed. Your progress is saved in this browser.</p>
-        <div class="callout"><b>Core Paper 2</b> (Pearson, written, 2.5 hours, 90 marks; Section A 40%, Section B 60%) covers content areas <b>3</b> Regulation, <b>4</b> Professionalism and ethics, <b>5</b> Security and risk, <b>7</b> Law and <b>13</b> Fundamentals of financial accounting 2. The Assistant Accountant occupational specialism (PO1 to PO5) is practised in the spreadsheet and Sage sections.</div>
         <div class="grid g2" style="margin-top:14px">
           <a class="list-item" href="#data"><b>📚 Data bank</b><br><span class="small muted">Trial balances, SPL, SFP, ETB and appropriation accounts for three businesses, plus two-year company data.</span></a>
           <a class="list-item" href="#sheets"><b>🧮 Spreadsheet tasks</b><br><span class="small muted">${TASKS.length} tasks with formulas, AutoSum, fill down and instant checking.</span></a>
